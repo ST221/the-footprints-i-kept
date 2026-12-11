@@ -6,7 +6,7 @@
 
 The Moon reviews Earth in one line:
 
-> Minus one star, since you stopped visiting: twice a day I wipe your footprints off the beach, but the ones you left on me, I kept.
+> Two stars: I went full and brought the tide in for your first kiss, and you still tell everyone it happened 'under the stars.'
 
 ## Run
 
